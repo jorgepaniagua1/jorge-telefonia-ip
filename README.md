@@ -2,7 +2,7 @@
 
 Web de documentación hecha con [VitePress](https://vitepress.dev) sobre la configuración de centralitas PBX con **Asterisk / Issabel** y teléfonos SIP.
 
-Autor: **Jorge Paniagua Asbon**
+Autor: **Jorge Paniagua Asbun**
 
 ## Uso
 
